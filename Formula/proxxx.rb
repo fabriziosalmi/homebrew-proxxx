@@ -7,23 +7,23 @@
 class Proxxx < Formula
   desc "Terminal cockpit for Proxmox VE & Proxmox Backup Server"
   homepage "https://fabriziosalmi.github.io/proxxx/"
-  version "0.19.1"
+  version "0.19.2"
   license "MIT"
 
   on_macos do
     # proxxx ships an Apple Silicon binary; Intel Macs run it via Rosetta 2.
     url "https://github.com/fabriziosalmi/proxxx/releases/download/v#{version}/proxxx-#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "8f08dd22ff826a5139cab1d63e66a2876486d052851a6d9f94d696f0dcb208a8"
+    sha256 "1b35f4b7312cf316b9ad6f3e0c71ceecd96bff0b06966e5aaf52ee54b512e9d8"
   end
 
   on_linux do
     on_intel do
       url "https://github.com/fabriziosalmi/proxxx/releases/download/v#{version}/proxxx-#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d1a1a54b7fc8013ece61bffbde5c43247ecb7e2ee31465d0edb49f764ac793cd"
+      sha256 "9d76fa7a7f9b318c03568efc86bedfa0a74df9ef940ab0cc420634e0be423f9e"
     end
     on_arm do
       url "https://github.com/fabriziosalmi/proxxx/releases/download/v#{version}/proxxx-#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d07ce4fac1473697a64446b39ca270832fc6fa3482ed55a782562dbf7b3dfb57"
+      sha256 "18dad461357ccbc508a6ae0cb1e3ed009ebad6a69a427292cdf480f91536deab"
     end
   end
 
